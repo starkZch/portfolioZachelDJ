@@ -2740,24 +2740,54 @@ background:
 
 /* Responsive Design */
 
-/* Tablet and Smaller Desktop */
+@media (min-width: 601px) and (max-width: 900px) {
 
-@media (max-width: 900px) {
-
-    .portfolio-introduction {
-        margin-left: 30px;
-        margin-right: 30px;
+    /* Hero */
+    .portfolio-hero {
+        min-height: 55vh;
+        padding: 65px 25px 35px;
     }
 
+    .portfolio-hero h1 {
+        font-size: clamp(34px, 5vw, 48px);
+    }
+
+    .portfolio-subtitle {
+        margin-top: 15px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Introduction Card */
+    .portfolio-introduction {
+        width: 85%;
+        box-sizing: border-box;
+
+        margin: 0 auto 75px;
+        padding: 35px 35px;
+    }
+
+    .portfolio-introduction h1 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .portfolio-introduction p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* Project Cards */
     .portfolio-projects {
         padding-left: 25px;
         padding-right: 25px;
     }
 
     .project-card {
-        padding: 35px 25px;
+        padding: 30px 25px;
     }
 
+    /* Photography */
     .photography-gallery {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
